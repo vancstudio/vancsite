@@ -99,5 +99,25 @@
             "enabled": false,
             "hostedButtonId": ""
         }
+    },
+    {
+        "id": "VANC-1796425423207",
+        "title": "Cascada Asterión",
+        "description": "",
+        "technique": "",
+        "collection": "",
+        "year": 2026,
+        "dimensions": "",
+        "edition": "",
+        "price": 0,
+        "status": "available",
+        "images": {
+            "main": "img/colec1/obra-06.jpeg",
+            "hover": "img/colec1/obra-04.jpeg"
+        },
+        "paypal": {
+            "enabled": false,
+            "hostedButtonId": ""
+        }
     }
 ]
