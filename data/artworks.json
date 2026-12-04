@@ -62,18 +62,18 @@
     },
     {
         "id": "VANC-1788551045688",
-        "title": "Cascada",
+        "title": "Finestra Indiscreta",
         "description": "",
         "technique": "",
         "collection": "",
         "year": 2026,
         "dimensions": "",
         "edition": "",
-        "price": 1500,
+        "price": 3500,
         "status": "available",
         "images": {
-            "main": "img/colec1/obra-04.jpeg",
-            "hover": "img/colec1/obra-06.jpeg"
+            "main": "img/colec2/WhatsApp Image 2026-08-01 at 15.15.52.jpeg",
+            "hover": "img/colec2/WhatsApp Image 2026-08-01 at 15.15.52.jpeg"
         },
         "paypal": {
             "enabled": true,
